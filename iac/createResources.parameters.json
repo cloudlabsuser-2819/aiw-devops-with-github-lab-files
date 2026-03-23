@@ -3,10 +3,10 @@
   "contentVersion": "1.0.0.0",
   "parameters": {
     "env": {
-      "value": "deploymentidvalue"
+      "value": "2142816"
     },
     "sqlPassword": {
-      "value": "bicepsqlpass"
+      "value": "pjqn37FOV*aM"
     },
     "aksLinuxAdminUsername": {
       "value": "localadmin"
